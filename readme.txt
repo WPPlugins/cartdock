@@ -5,7 +5,7 @@ Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
 Requires Plugins: woocommerce
-Stable tag: 1.1.9
+Stable tag: 1.1.11
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,10 @@ To read the code, report a bug or suggest a change, the repository is at
 * The bar is fixed to the viewport and starts hidden, so it does not cause layout shift.
 * Ships with a POT file for translation, and deleting the plugin removes the two options it stores.
 * Declares HPOS and cart/checkout blocks compatibility.
+
+= Works with other Plogins plugins =
+
+* [Swift - Buy Now Button for WooCommerce](https://plogins.com/plogins-swift/) - with Swift active, tick "Show the Swift Buy Now button in the sticky bar" under Ecosystem integrations and the sticky bar shows Swift's Buy Now button next to Add to cart on simple products.
 
 == Cartdock Pro ==
 
@@ -110,6 +114,10 @@ Yes. Set the scroll threshold in pixels under **WooCommerce > Cartdock** (0-5000
 Yes. On simple products the bar shows the title, price and add-to-cart button. On variable products it tracks the selected variation.
 
 
+= Does it work with Swift? =
+
+Yes. With Swift active, tick "Show the Swift Buy Now button in the sticky bar" under WooCommerce > Cartdock, Ecosystem integrations. Simple products then get Swift's Buy Now button in the bar next to Add to cart; variable products do not show it. Add to cart in the bar still only adds to the cart.
+
 = Does this plugin work on WordPress Multisite? =
 
 Yes. This plugin is compatible with WordPress Multisite. Network activate it or activate it on individual sites; each site keeps its own settings and data.
@@ -139,6 +147,12 @@ Cartdock sends no email and makes no HTTP requests of its own.
 Cartdock is fully translatable and ships the `cartdock.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
 == Changelog ==
+
+= 1.1.11 =
+* The Swift line under Ecosystem integrations links to the plugin search on the Add Plugins screen when Swift is not installed.
+
+= 1.1.10 =
+* Added: with Swift - Buy Now Button for WooCommerce active, the sticky bar shows the Buy Now button next to Add to cart on simple products. It can be switched off under Settings, Ecosystem integrations.
 
 = 1.1.9 =
 * Links point at the new plogins.com address and the renamed GitHub repository.
