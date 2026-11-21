@@ -3,7 +3,7 @@
  * Plugin Name:       Cartdock - Sticky Add to Cart for WooCommerce
  * Plugin URI:        https://plogins.com/cartdock/
  * Description:        A sticky add-to-cart bar that appears on scroll, boosting conversions on long product pages.
- * Version:           1.1.13
+ * Version:           1.1.14
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Requires Plugins:  woocommerce
@@ -14,7 +14,7 @@
  * Text Domain:       cartdock
  * Domain Path:       /languages
  * WC requires at least: 8.0
- * WC tested up to: 11.0
+ * WC tested up to: 11.2
  *
  * @package Anchor
  */
@@ -25,7 +25,7 @@ namespace Anchor;
 
 defined('ABSPATH') || exit;
 
-const VERSION     = '1.1.13';
+const VERSION     = '1.1.14';
 const PLUGIN_FILE = __FILE__;
 
 define('ANCHOR_DIR', plugin_dir_path(__FILE__));
